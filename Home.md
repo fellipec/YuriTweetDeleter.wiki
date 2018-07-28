@@ -25,8 +25,3 @@ Click on `Select tweets` to automatically select all the tweets matching your se
 You can manually select the tweets. Hold `<CTRL>` while clicking to select multiple tweets. When you are satisfied with your selection, click on the button `Delete Tweets`. The program will then issue deletion commands to Twitter. This may take a while to complete. 
 
 
-***
-
-
-This program is licensed in the terms of [GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). The software is provided "as-is" without any warranties of any kind.
-
