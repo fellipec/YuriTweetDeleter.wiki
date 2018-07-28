@@ -4,6 +4,11 @@ For a number of reasons, you may want to delete old things you tweeted. Doing th
 
 ### How to use
 
+You may want to watch the tutorial on [YouTube](https://www.youtube.com/watch?v=YV0OdgZf8lM).
+
+[![Youtube](https://www.youtube.com/yt/img/logo_1x.png)](https://www.youtube.com/watch?v=YV0OdgZf8lM)
+
+
 The first step is to download your Twitter archive. You can request it on [this link](https://twitter.com/settings/account). It may take some time for the Twitter process it.
 
 Once you get the file, unzip it. You will need the file named `tweets.csv`
